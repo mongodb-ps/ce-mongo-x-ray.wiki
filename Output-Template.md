@@ -1,4 +1,3 @@
-## Output Template
 Different template allows you to customize the report in your own way. Currently there are the following templates:
 - `standard.html`: Standard output.
 - `no-netork.html`: Removed the link to the resources on the internet. Embeds the content directly into the template instead.
