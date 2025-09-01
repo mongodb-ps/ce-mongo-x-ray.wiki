@@ -33,7 +33,7 @@ The following structures can show up at many different places in the result.
 - `members`: `array`. Replica set members. Refer to the [Member Structure](#member-structure).
 - `rawResult`: `object`. Raw data collected by the item, against the replica set.
 
-#### 5.1.3 Sharded Cluster
+#### Sharded Cluster
 - `type`: `SH`
 - `map`: `object`. Subdocument for all the sharded cluster components.
   - `config`: `object`. Subdocument for all the config server members.
