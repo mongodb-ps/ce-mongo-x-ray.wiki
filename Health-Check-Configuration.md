@@ -54,7 +54,7 @@ Check sets allows you to define a group of check items that you want to run agai
 To define a checkset, add a new key in the `checksets` section:
 - `checksets.<your set name>.items`: Array of strings. The names of check items.
 
-#### 2 Item Config
+### 2 Item Config
 *The `item_config` section in the above example.*  
 Each check item uses some thresholds to help determine whether a value is in the reasonable range. Some items don't need any thresholds like the `SecurityItem`. Exceeding any threshold will record a test fail item in the final report.
 
