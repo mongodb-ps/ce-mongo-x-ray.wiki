@@ -12,7 +12,7 @@ The raw data collected by each item is organized in a structure that reflects th
 The raw result collected will be mounted at the node or cluster level depending on which it runs against.
 
 ### Shared Structures
-The following structures can show up at many different places in the result.
+The following structures can show up at many different positions in the result.
 
 #### Test Result Structure.
 - `testResult`: `array`. The failed items.
@@ -27,13 +27,16 @@ The following structures can show up at many different places in the result.
   - `rawResult`: `object`. Raw data collected by the item, against the current host.
   - `testResult`: `array`. The failed items. Refer to the [Test Result Structure](#test-result-structure).
 
+### Full Structures
 #### Replica Set
+If you run against a replica set, this is the output structure.
 - `type`: `string`. `RS`
 - `setName`: `string`. The replica set name.
 - `members`: `array`. Replica set members. Refer to the [Member Structure](#member-structure).
 - `rawResult`: `object`. Raw data collected by the item, against the replica set.
 
 #### Sharded Cluster
+If you run against a sharded cluster, this is the output structure.
 - `type`: `SH`
 - `map`: `object`. Subdocument for all the sharded cluster components.
   - `config`: `object`. Subdocument for all the config server members.
