@@ -3,10 +3,13 @@ The output will be in the `output/` or folder specified by you. For each run, th
 The output consists of:
 - `report.md` and `report.html`: The final report. In the report you'll see the failed items, and some some raw data collected by each check item.
 - `<check item>_raw.json`: Complete raw data collected by each item. You can use them to integrate with other systems.
-
-<span style="color: yellow;">**The following contents here are mainly for developers or integration with other systems.**</span>
+## Human Readable Report
+- `report.md` is in `markdown` format. You can use any preview tool to read visualize the content.
+- `report.html` is converted from the `report.md`, and add more interactive functions for easy reading.
 
 ## Raw Data Structure
+<span style="color: yellow;">**The raw data structure are mainly for developers or integration with other systems.**</span>
+
 The raw data collected by each item is organized in a structure that reflects the structure of your target cluster. This is mainly because some check items are better run against the cluster. E.g.: Get replica set config and status. While others may be better against the node. E.g.: Get storage fragmentation ratio.
 
 The raw result collected will be mounted at the node or cluster level depending on which it runs against.
