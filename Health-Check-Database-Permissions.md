@@ -53,3 +53,11 @@ db.createRole({
 })
 ```
 If you are using Atlas clusters, there will be no `indexStats` permission. You can inherit `clusterMonitor` to have the right permission.
+If you are using sharded cluster 8.0 or later, MongoDB doesn't allow direct access to the shard members. You'll need the [directShardOperations](https://www.mongodb.com/docs/manual/sharding/#connecting-to-a-sharded-cluster) role to run the tool:
+```javascript
+db.createRole({
+  role: "xray",
+  roles: ['directShardOperations'],
+  // ...
+});
+```
