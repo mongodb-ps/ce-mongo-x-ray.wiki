@@ -4,7 +4,7 @@ There are 2 options you can utilize:
 - Use OpenAI API. Need OpenAI API key.
 - Use local AI model. Need to configure some AI options.
 
-To choose which option to use, you need to set the `ai_support` to one of the following:
+To choose which option to use, you need to set the `ai_support` in `config.json` to one of the following:
 - `local`: Local AI model.
 - `gpt`: Open AI.
 - `none`: (Default) Disable AI.
