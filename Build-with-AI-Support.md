@@ -11,22 +11,25 @@ To choose which option to use, you need to set the `ai_support` in `config.json`
 
 You also need to finish the following set ups before you can use this feature.
 
-## Use OpenAI API
-Using OpenAI API requires you to have OpenAI API subscription. Normal build already has OpenAI modules included. You only need to export API key before running the tool, and whenever there are W/E/F logs, they will be sent to OpenAI for analysis.
-```bash
-export OPENAI_API_KEY=<your api key>
-```
-It's also possible to customize which GPT model to use, but for now it's defined as a const `GPT_MODEL` in `libs.ai`.
+## Build with AI Modules
+This only applies when you use the binaries built by `make`. If you use PyPi or run the source code, you can skip this step.
 
-## Use Local AI Model
-For faster analysis, you can also use local AI models.
-
-Because local AI model will take significantly more space (For the model), and also makes the executable much bigger, the AI support requires you enable it when building the executable:
+Because the AI model takes significantly more space (For the model), and also makes the executable much bigger, the AI support requires you enable it when building the executable:
 ```bash
 make build-ai
 ```
 The executable will be named `x-ray-ai` in `dist`.
 
-There are also options that you can customize, also as consts in `libs.ai`:
+## Use OpenAI API
+Using OpenAI API requires you to have OpenAI API subscription. You need to export API key before running the tool, and whenever there are W/E/F logs, they will be sent to OpenAI for analysis.
+```bash
+export OPENAI_API_KEY=<your api key>
+```
+It's also possible to customize which GPT model to use, but for now it's defined as a const `GPT_MODEL` in `x_ray.ai`.
+
+## Use Local AI Model
+For faster analysis, you can also use local AI models.
+
+There are also options that you can customize, also as consts in `x_ray.ai`:
 - `MODEL_NAME`: Huggingface model name.
 - `MAX_NEW_TOKENS`: Number of tokens in the output.
