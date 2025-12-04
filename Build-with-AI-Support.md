@@ -28,8 +28,11 @@ export OPENAI_API_KEY=<your api key>
 It's also possible to customize which GPT model to use, but for now it's defined as a const `GPT_MODEL` in `x_ray.ai`.
 
 ## Use Local AI Model
+**Experimental!**
 For faster analysis, you can also use local AI models.
 
 There are also options that you can customize, also as consts in `x_ray.ai`:
 - `MODEL_NAME`: Huggingface model name.
 - `MAX_NEW_TOKENS`: Number of tokens in the output.
+
+The model will be downloaded the first time you run x-ray.
