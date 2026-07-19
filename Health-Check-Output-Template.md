@@ -1,6 +1,10 @@
-Different template allows you to customize the report in your own way. Currently there are the following templates:
-- `standard.html`: Standard output.
-- `no-netork.html`: Removed the link to the resources on the internet. Embeds the content directly into the template instead.
-- `full.html`: Enable all features. Need internet access.
+Templates allow you to customize the report's look and feel. Currently the following template is available:
+- `full.html`: Enables all features (outline navigation, syntax highlighting, charts). Requires internet access for CDN resources.
 
-When you create your own template, put the `{{ content }}` in a proper position. The placeholder will later be replaced by the report content.
+Each module has its own template, specified in `config.json` under `<module>.template`:
+- `healthcheck`: `healthcheck/full.html`
+- `log`: `log/full.html`
+- `gmd`: `gmd/full.html`
+- `ftdc`: `ftdc/full.html`
+
+When you create your own template, place `{{ content }}` where the rendered report should appear. The placeholder is replaced with the generated HTML at runtime.
